@@ -33,7 +33,7 @@ Three tools for building with AI agents, and for understanding what they built, 
   *Impact:* published on [npm](https://www.npmjs.com/package/website-mcp). The [demo tool](https://github.com/AdinathChaudhari/website-mcp#demo) passes 8 of 8 test cases with no model call.
 - **[preflight-review](https://github.com/AdinathChaudhari/preflight-review)** reviews a branch with AI before the push and reports only what it confirmed in the code.<br>
   *Why:* AI reviewers report guesses.<br>
-  *Impact:* in the [seeded eval](https://github.com/AdinathChaudhari/preflight-review/blob/main/docs/measurements.md#eval-1--seeded-set-real-models-2026-10-30) on v1.0 it found 7 of 7 planted bugs, with 0 findings on the clean control. Recall on large real diffs is not measured yet. Since v1.3 it runs on macOS, Linux and Windows, with the tests run in CI on all three.
+  *Impact:* in the [seeded eval](https://github.com/AdinathChaudhari/preflight-review/blob/main/docs/measurements.md#eval-1--seeded-set-real-models-2026-10-30) on v1.0 it found 7 of 7 planted bugs, with 0 findings on the clean control. Recall on large real diffs is not measured yet. Since v1.3 it runs on macOS, Linux and Windows, with the tests run in CI on all three. On 6 merged PRs that another AI reviewer had passed, v1.4 found 14 issues, including a critical auth bypass. Every one was checked and judged real, with 0 false alarms.
 
 ## Passion projects
 
